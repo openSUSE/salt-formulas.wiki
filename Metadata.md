@@ -8,6 +8,7 @@ This subdirectory should contain at least a `metadata.yml` file, but can optiona
 ## Sample
 
 ```
+---
 summary:
   Salt states for managing examples
 description:
